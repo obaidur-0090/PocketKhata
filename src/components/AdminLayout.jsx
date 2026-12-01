@@ -86,7 +86,7 @@ export default function AdminLayout() {
         </nav>
         <div className="sidebar-bottom hidden md:block">
           <div className="help-card">
-            <h1 className="text-red-500">This apps make my "Obaidur Rahman"</h1>
+            <h1 className="text-red-500">This apps made by "Obaidur Rahman"</h1>
           </div>
           <button type="button" className="profile-button" onClick={() => setLogoutOpen(true)}>
             <span className="avatar avatar-red">{(session?.name || 'A').slice(0, 1).toUpperCase()}</span>
