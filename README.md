@@ -3,8 +3,7 @@
 A responsive digital ledger for small businesses, built with React, Vite, Tailwind CSS, DaisyUI, React Router, Recharts, and Firebase Authentication.
 
 ## Demo (firebase)
-<!-- [Demo](https://pocketkhata2.web.app/) -->
-upcoming...
+[Demo](https://pocketkhata2.web.app/)
 
 ## Run locally
 
